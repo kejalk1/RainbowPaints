@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin – Inquiries</title>
+  <link rel="stylesheet" href="../assets/css/admin-style.css">
+</head>
+<body>
+
+<nav class="admin-nav">
+  <h2>Admin Panel</h2>
+  <ul>
+    <li><a href="dashboard.html">Home</a></li>
+    <li><a href="products.html">Products</a></li>
+    <li><a href="inquiries.html" class="active">Inquiries</a></li>
+    <li><a href="login.html">Logout</a></li>
+  </ul>
+</nav>
+
+<main class="admin-content">
+  <h1>Customer Inquiries</h1>
+
+  <table id="inquiriesTable">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Message</th>
+        <th>Date</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- Messages will load here -->
+    </tbody>
+  </table>
+</main>
+
+<!-- Firestore logic -->
+<script type="module" src="inquiries.js"></script>
+
+</body>
+</html>

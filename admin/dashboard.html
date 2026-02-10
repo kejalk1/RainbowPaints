@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Panel</title>
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="../assets/css/admin-style.css">
+
+  <style>
+    .dashboard-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .dashboard-card {
+      background-color: #e0e7ff;
+      padding: 30px;
+      border-radius: 12px;
+      text-align: center;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .dashboard-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+    }
+
+    .dashboard-card h2 {
+      margin-bottom: 10px;
+    }
+
+    .dashboard-card p {
+      color: #333;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="dashboard.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="inquiries.html">Inquiries</a>
+    <a href="login.html">Logout</a>
+  </nav>
+
+  <!-- MAIN CONTAINER -->
+  <div class="container">
+
+    <h1>Admin Home</h1>
+    <p>Select an action to manage the factory operations 👇</p>
+
+    <!-- DASHBOARD CARDS -->
+    <div class="dashboard-grid">
+
+      <a href="products.html" style="text-decoration: none;">
+        <div class="dashboard-card">
+          <h2>➕ Add Products</h2>
+          <p>Add new products to the factory catalog</p>
+        </div>
+      </a>
+
+      <a href="products.html" style="text-decoration: none;">
+        <div class="dashboard-card">
+          <h2>📦 Manage Products</h2>
+          <p>Edit, update or delete existing products</p>
+        </div>
+      </a>
+
+      <a href="inquiries.html" style="text-decoration: none;">
+        <div class="dashboard-card">
+          <h2>📩 View Inquiries</h2>
+          <p>Check and respond to customer inquiries</p>
+        </div>
+      </a>
+
+    </div>
+
+  </div>
+
+</body>
+</html>

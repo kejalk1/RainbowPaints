@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Manage Products</title>
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="../assets/css/admin-style.css">
+
+  <style>
+    .form-section {
+      margin-top: 20px;
+      margin-bottom: 40px;
+    }
+
+    .form-section h2 {
+      margin-bottom: 15px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .form-grid textarea {
+      grid-column: span 2;
+    }
+
+    .form-grid button {
+      grid-column: span 2;
+      width: 200px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="products.html">Products</a>
+    <a href="inquiries.html">Inquiries</a>
+    <a href="login.html">Logout</a>
+  </nav>
+
+  <!-- MAIN CONTAINER -->
+  <div class="container">
+
+    <h1>Manage Products</h1>
+    <p>Add, update, or remove products from the factory catalog 📦</p>
+
+    <!-- ADD PRODUCT SECTION -->
+    <div class="form-section">
+
+      <h2>Add New Product</h2>
+
+      <form>
+        <div class="form-grid">
+
+          <div>
+            <label>Product Name</label>
+            <input type="text" placeholder="Enter product name" required>
+          </div>
+
+          <div>
+            <label>Price (₹)</label>
+            <input type="number" placeholder="Enter price" required>
+          </div>
+
+          <div>
+            <label>Quantity</label>
+            <input type="number" placeholder="Enter quantity" required>
+          </div>
+
+          <div>
+            <label>Category</label>
+            <input type="text" placeholder="Paint / Primer / Coating">
+          </div>
+
+          <div>
+            <label>Description</label>
+            <textarea placeholder="Product description"></textarea>
+          </div>
+
+          <button type="submit">Add Product</button>
+
+        </div>
+      </form>
+
+    </div>
+
+    <!-- PRODUCT LIST SECTION -->
+    <h2>Product List</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Price (₹)</th>
+          <th>Quantity</th>
+          <th>Category</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>Exterior Wall Paint</td>
+          <td>1200</td>
+          <td>50</td>
+          <td>Paint</td>
+          <td>
+            <button>Edit</button>
+            <button>Delete</button>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Waterproof Primer</td>
+          <td>900</td>
+          <td>30</td>
+          <td>Primer</td>
+          <td>
+            <button>Edit</button>
+            <button>Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+  </div>
+
+</body>
+</html>
